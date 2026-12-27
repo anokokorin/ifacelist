@@ -43,6 +43,10 @@ Rows are sorted by interface name. Addresses are sorted as strings and joined wi
 
 The command exits with status 1 when the interface list cannot be read or when an unknown flag is supplied.
 
+## Exit status
+
+The command exits with status 0 on success. It exits with status 1 when the interface list cannot be read or a flag is rejected, and it does not write a partial table after a collection error.
+
 ## Output format
 
 The table has four columns and a single header row:
